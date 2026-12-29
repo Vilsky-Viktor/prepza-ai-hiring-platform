@@ -1,5 +1,5 @@
 # The official image plus pgvector, which library uses to find topics similar to a new one.
-FROM postgres:18-alpine@sha256:77f585114c32fbca283dc835b0596f4e52b51b4c6662d7810b2f4084f60a1873
+FROM postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
 
 ARG PGVECTOR_VERSION=0.8.1
 
